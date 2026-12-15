@@ -1,0 +1,10 @@
+import Hero from '../features/portfolio/Hero'
+import About from '../features/portfolio/About'
+import Skills from '../features/portfolio/Skills'
+import Projects from '../features/portfolio/Projects'
+import Resume from '../features/portfolio/Resume'
+import Contact from '../features/portfolio/Contact'
+import Experience from '../features/portfolio/Experience'
+import Education from '../features/portfolio/Education'
+import useResume from '../hooks/useResume'
+export default function PortfolioPage(){const cv=useResume();return <><Hero cv={cv}/><About/><Skills/><Experience/><Projects/><Education/><Resume cv={cv}/><Contact/></>}

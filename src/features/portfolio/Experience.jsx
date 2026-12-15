@@ -1,0 +1,7 @@
+import Section from '../../components/Section'
+const roles=[
+ {company:'iOPEX Technologies',role:'Technical Support Engineer',period:'June 2024 – April 2026',points:['Supported customers in a US voice process for Arlo cameras, handling technical queries and troubleshooting.','Assisted with sales, billing, subscriptions and product-related support; handled escalations and supported new joiners.']},
+ {company:'HCL',role:'Process Associate',period:'February 2023 – April 2024',points:['Reviewed insurance documentation and coordinated collection of missing information.','Supported pre-authorisation, eligibility verification, patient calling, charge entry, payment posting and denial/rejection workflows.']},
+ {company:'OIA Global Pvt. Ltd.',role:'Trainee – Logistics (College Internship)',period:'26-day internship',points:['Received practical exposure to packaging, quality checks, documentation and loading/unloading operations.']}
+]
+export default function Experience(){return <Section id="experience" title="Professional experience"><div className="space-y-4">{roles.map(r=><article key={r.company} className="card"><div className="flex flex-wrap items-baseline justify-between gap-2"><div><h3>{r.role}</h3><p className="text-[#b9c9ac]">{r.company}</p></div><span className="text-xs text-zinc-500">{r.period}</span></div><ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-[#aeb5a9]">{r.points.map(p=><li key={p}>{p}</li>)}</ul></article>)}</div></Section>}

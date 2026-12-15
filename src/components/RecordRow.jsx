@@ -1,0 +1,3 @@
+export default function RecordRow({x,title,sub,onSolve,onEdit,onDelete}){
+  return <li className="card flex flex-wrap items-center justify-between gap-3"><div className="min-w-0 break-words"><b>{title}</b><p className="text-sm text-zinc-400">{sub}</p>{x.notes&&<p className="text-sm">{x.notes}</p>}</div><div className="flex flex-wrap gap-2">{x.url&&<a className="btn alt" href={x.url} target="_blank" rel="noreferrer">Open</a>}{x.status==='Unsolved'&&<button className="btn" onClick={()=>onSolve({...x,status:'Solved'})}>Mark solved</button>}<button className="btn alt" onClick={()=>{onEdit(x);scrollTo(0,0)}}>Edit</button><button className="btn alt" onClick={()=>onDelete(x.id)}>Delete</button></div></li>
+}

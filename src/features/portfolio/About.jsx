@@ -1,0 +1,3 @@
+import Section from '../../components/Section'
+import {me} from '../../config/profile'
+export default function About(){return <Section id="about" title="About me"><div className="mb-5 max-w-3xl text-[#aeb5a9]"><p>I’m a technology professional transitioning into software development, bringing together customer-facing experience, operational problem-solving and hands-on application building.</p></div><div className="grid gap-4 md:grid-cols-2">{Object.entries(me.about).map(([k,v])=><div key={k} className="card"><h3>{k}</h3><p className="mt-2 text-sm text-[#aeb5a9]">{v}</p></div>)}</div></Section>}
